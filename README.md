@@ -63,4 +63,4 @@ I’m an Automation QA Engineer passionate about delivering reliable, high-quali
 
 > “Quality is not an act, it is a habit.” ✨
 
-Thanks for visiting my profile! Feel free to explore my repositories, share feedback, or connect with me. 🤝
+Thanks for visiting my profile! Feel free to explore my repositories, share feedback, and connect with me. 🤝
