@@ -1,6 +1,6 @@
 # 👋 Hi, I'm SABITH AHAMMED
 
-### Automation QA Engineer | Quality Advocate | Test Automation Enthusiast
+### Automation QA Engineer | Quality Engineer | Test Automation Enthusiast
 
 Welcome to my GitHub profile! 🚀  
 I’m an Automation QA Engineer passionate about delivering reliable, high-quality, and seamless software experiences. I enjoy transforming repetitive testing into efficient automated solutions and collaborating with teams to release better products with confidence.
